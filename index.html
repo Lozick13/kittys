@@ -1,0 +1,141 @@
+<!doctype html><html lang="ru"><meta charset=utf-8><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow"><title>Шуша и Пышка • Для Анечки</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:auto;background:#fff8ee;color:#472731;font:17px/1.5 "Segoe UI",sans-serif}main,header{width:min(1120px,90%);margin:auto}header,nav,.row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}header{padding:22px 0;border-bottom:1px solid #e8d6ca}b{font: bold 23px Georgia}button,a{color:inherit;text-decoration:none;font:inherit;cursor:pointer;background:none;border:0;padding:0}button:hover,a:hover{color:#d74558}header button{border:1px solid #dfb6ac;border-radius:30px;padding:8px 17px;font-size:15px}
+section{display:grid;grid-template-columns:1fr 1fr;align-items:center;padding:68px 0 86px;gap:5%}small{font:bold 12px Arial;letter-spacing:3px;color:#b33a50;text-transform:uppercase}h1,h2{font:normal clamp(68px,8.5vw,120px)/.93 Georgia;margin:22px 0;letter-spacing:-.06em}i{color:#df455c}p{max-width:380px;color:#78565a}.go{display:inline-block;background:#b92e49;color:white;border-radius:40px;padding:15px 26px;margin-top:14px}.go:hover{background:#95233a;color:white}
+figure{margin:auto;position:relative;width:88%;background:white;padding:13px 13px 18px;transform:rotate(5deg);box-shadow:0 12px 35px #692f2926;text-align:center;font:italic 24px Georgia;transition:.5s}figure:hover{transform:rotate(1deg)}figure:before{content:"";position:absolute;background:#f8bfbdcc;width:34%;height:36px;left:33%;top:-16px;transform:rotate(-10deg)}figure:after{content:"♡";position:absolute;bottom:10%;left:-12%;font:100px Georgia;color:#ec4761;transform:rotate(-22deg);text-shadow:2px 3px white;pointer-events:none}img{width:100%;display:block;object-fit:cover}figure img{aspect-ratio:1;object-position:center 25%;margin-bottom:16px}figure button{width:100%}h2{font-size:clamp(39px,5vw,66px)}nav{gap:4px}nav button{padding:8px 15px;border-radius:25px}nav .on{background:#f9cdd0;color:#86273b}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:32px 22px;margin-top:24px}.grid button{text-align:left;font:italic 21px Georgia;transition:transform .65s,opacity .65s;transition-delay:var(--delay)}span{display:block;overflow:hidden;border-radius:20px;margin-bottom:12px}span img{aspect-ratio:1;transition:transform .7s}button:hover span img{transform:scale(1.07)}footer{text-align:center;padding:70px 0}dialog{border:none;border-radius:24px;background:#fff8ee;color:inherit;padding:20px;width:min(540px,94%);text-align:center;font:23px Georgia}dialog::backdrop{background:#271220bd;backdrop-filter:blur(8px)}dialog img{max-height:68vh;object-fit:contain;margin:12px auto;border-radius:12px}dialog button{font:28px Arial;padding:4px 10px}dialog p{margin:24px auto;line-height:1.45}em{position:fixed;bottom:-50px;color:#e95068;animation:fly 3s forwards;pointer-events:none}@keyframes fly{to{transform:translate(40px,-110vh) rotate(60deg);opacity:0}}@keyframes show{from{opacity:0;transform:translateY(16px)}}
+@media(max-width:720px){section{display:block;padding:42px 0}figure{margin:58px auto 28px;width:82%;font-size:19px}.grid{grid-template-columns:1fr 1fr;gap:22px 12px}.grid button{font-size:17px}nav button{font-size:15px;padding:8px 10px}b{font-size:18px}header button{padding:7px 10px}h1{font-size:19vw}h2{margin-bottom:8px}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}em{display:none}}
+
+.block{border-top:1px solid #e8d6ca;padding:26px 0 62px}
+.block h2{transition:.7s}
+.block i{display:inline-block;animation:pulse 2.8s infinite}
+.reveal:not(.seen){opacity:0;transform:translateY(38px) rotate(-2deg)}
+.grid button:nth-child(even).reveal:not(.seen){transform:translateY(38px) rotate(2deg)}
+@media(min-width:721px){.b2 .grid{grid-template-columns:repeat(4,1fr)}.b3 .grid{grid-template-columns:repeat(2,1fr)}}
+figure:after{animation:bob 3s ease-in-out infinite}
+dialog[open],dialog img{animation:show .38s both}
+section>div{animation:show .8s both}
+@keyframes pulse{45%{transform:scale(1.18) rotate(12deg)}}
+@keyframes bob{50%{transform:translateY(-13px) rotate(-12deg)}}
+@media(prefers-reduced-motion:reduce){.reveal:not(.seen){opacity:1;transform:none!important}}
+
+#progress{position:fixed;top:0;left:0;height:4px;background:#d64464;z-index:5;width:100%;transform-origin:left;transform:scaleX(0)}
+.peek{position:absolute;width:24%;right:5%;top:0;z-index:-1;animation:peek 5s ease-in-out infinite}
+figure button{background:white;position:relative}
+@keyframes peek{0%,100%{transform:translateY(0)}25%,72%{transform:translateY(-85%) rotate(6deg)}50%{transform:translateY(-85%) rotate(-7deg)}}
+.peek g{transform-origin:50px 40px;animation:blink 5s infinite}
+@keyframes blink{0%,40%,45%,100%{transform:scaleY(1)}42%{transform:scaleY(.04)}}
+.block{position:relative}
+.trail{position:absolute;top:-12px;right:4%;display:flex;gap:12px;background:#fff8ee;padding:0 12px}
+.trail svg{position:relative;width:24px;height:24px;fill:#d74c63;transform:rotate(78deg);animation:step 4s infinite;animation-delay:calc(var(--i)*.32s)}
+@keyframes step{0%,65%,100%{opacity:.13}10%,40%{opacity:1;transform:rotate(78deg) scale(1.15)}}
+.grid span{transition:box-shadow .3s;will-change:transform}
+.grid button:hover span{box-shadow:0 12px 22px #60212630}
+.spark{position:fixed;width:23px;height:23px;pointer-events:none;fill:#df455c;z-index:9}
+#inside{overflow:hidden}
+@media(min-width:721px){.b3 .grid{grid-template-columns:repeat(3,1fr)}.b2 .grid{grid-template-columns:repeat(12,1fr)}.b2 button{grid-column:span 3}.b2 button:nth-child(n+5){grid-column:span 4}}
+@media(max-width:720px){.grid button:last-child{grid-column:1/-1}.grid button:last-child img{aspect-ratio:1.55}.block{padding-bottom:54px}.trail svg{width:19px;height:19px}figure{margin-top:85px}}
+
+#waiter{position:fixed;inset:0;background:#fff8ee;display:grid;place-items:center;z-index:99;text-align:center;padding:20px}
+#waiter>div{width:min(100%,390px)}
+#waiter i{display:inline-block;font:68px Georgia;animation:pulse 1.6s infinite}
+#waiter progress{width:100%;height:13px;border:0;border-radius:20px;overflow:hidden;background:#f6ddd9;accent-color:#bb354e;margin:20px 0 10px}
+progress::-webkit-progress-bar{background:#f6ddd9}progress::-webkit-progress-value{background:#bb354e;border-radius:20px;transition:width .18s}
+#waiter p{margin:8px auto}body.busy{overflow:hidden}body.busy :is(main,header){visibility:hidden}
+</style>
+<body class="busy"><div id="waiter"><div><i>♡</i><br><b>Шуша и Пышка</b><p id="message">Загружаем фотографии, пожалуйста, подождите…</p><progress id="meter" aria-label="Загрузка фотографий" max="100" value="0"></progress><div class="row"><strong id="percent">0%</strong><div id="eta" role="status">Оцениваем время…</div></div><button hidden id="retry" class="go">Повторить загрузку</button></div></div><header><b>♡ Наши девочки</b><button onclick="letter()">✉ Для Анечки</button></header>
+<svg width="0" height="0" style="position:absolute"><symbol id="paw" viewBox="0 0 42 42"><ellipse cx="6" cy="17" rx="4" ry="6"/><ellipse cx="15" cy="9" rx="4" ry="6"/><ellipse cx="26" cy="9" rx="4" ry="6"/><ellipse cx="36" cy="17" rx="4" ry="6"/><path d="M8 32 Q8 27 16 21 Q21 16 26 21 Q39 34 31 37 Q27 39 21 36 Q7 41 8 32"/></symbol></svg><div id="progress"></div><main><section><div><small>Домашний фотоальбом</small><h1>Шуша<br><i>и Пышка</i></h1><p>Одна паркуется на пылесосе. Вторая смотрит так, будто ей за него ещё платить.</p><a class="go" href="#album">Листать альбом　↓</a></div><figure><div class="peek" aria-hidden="true"><svg viewBox="0 0 100 74"><path d="M6 72L7 6Q8 1 32 19Q50 14 68 19Q94 1 94 6L95 72Z" fill="#573942"/><g fill="#fff5df"><ellipse cx="31" cy="40" rx="4" ry="6"/><ellipse cx="68" cy="40" rx="4" ry="6"/></g><path fill="#f3a197" d="M44 46h12l-6 6Z"/></svg></div><button onclick="openPic(list.indexOf(0))"><img id="cover" alt="Шуша и Пышка в домике">Один домик на двоих ♡</button></figure></section>
+<div id="album"></div><footer><button class="go" onclick="letter()">Открыть письмо Анечке ♡</button></footer></main>
+<dialog id="pop"><div class="row"><small id="count"></small><button aria-label="Закрыть" onclick="pop.close()">×</button></div><div id="inside"></div></dialog>
+<script>
+const photos=Array.from({length:23},(_,i)=>'./'+i+'.jpg'),captions=["Один домик на двоих","У Шуши мир вверх дном","Клубочки пересчитаны. Один почему-то мурчит.","Я сказала «мяу» три минуты назад!","Ещё пять минуточек","Лапкой придержу одеяло, а то встанешь","Я не размытая, я быстрая","Столик на одну. Пока что.","Пышка ведёт приём. По одной вкусняшке.","Раковину заняла. Гладить можно.","С напарником следим за голубями","А ты кто такая?","Чек не сохранился. Оставляем?","Можно я с тобой?","Кажется, у меня появился хвостик","Такси до кухни подъехало","Серьёзное фото. Шуша, не мяукай.","Давай лапку","Не дотянулась. Давай ещё раз!","Зеркальце, скажи, кто тут две самые красивые?","Воду не включать!","Обнимаю как умею","Столик всё-таки на двоих"],types=[1,2,2,2,2,2,2,2,3,3,3,1,1,1,1,1,1,1,1,1,1,1,1]
+let list=[],index,start
+cover.dataset.pic=0
+for(const [n,title] of [[2,'Шуша'],[3,'Пышка'],[1,'Наши девочки вместе']]){
+let trail='<div class="trail" aria-hidden="true">'+Array.from({length:7},(_,i)=>'<svg style="--i:'+i+';top:'+(i%2?7:-6)+'px"><use href="#paw"/></svg>').join('')+'</div>'
+let cards=''
+captions.forEach((name,j)=>{
+if(types[j]!==n)return
+let k=list.push(j)-1
+cards+='<button onclick="openPic('+k+')" style="--delay:'+((k%2)*110)+'ms"><span><img alt="" data-pic="'+j+'"></span>'+name+'</button>'
+})
+album.insertAdjacentHTML('beforeend','<article class="block b'+n+'">'+trail+'<h2>'+title+' <i aria-hidden="true">♡</i></h2><div class="grid">'+cards+'</div></article>')
+}
+if('IntersectionObserver' in window){
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('seen');observer.unobserve(e.target)}}))
+document.querySelectorAll('article h2,.grid button').forEach(el=>{el.classList.add('reveal');observer.observe(el)})
+}
+function openPic(k){index=(k+list.length)%list.length;let j=list[index];count.textContent=(index+1)+' / '+list.length;inside.innerHTML='<img alt="'+captions[j]+'" src="'+photos[j]+'"><div class="row"><button aria-label="Назад" onclick="openPic(index-1)">‹</button><div style="flex:1">'+captions[j]+'</div><button aria-label="Вперёд" onclick="openPic(index+1)">›</button></div>';if(!pop.open)pop.showModal()
+if(!quiet)inside.firstChild.animate([{transform:'translateX('+(k<index||k<0?-50:50)+'px) scale(.93)',opacity:0},{transform:'none',opacity:1}],{duration:420,easing:'ease-out'})}
+function letter(){index=null;count.textContent='Только для тебя';inside.innerHTML='<h2><i>Анечка,</i></h2><p>смотри, сколько в доме места. А эти две всё равно лезут в один крошечный домик.</p><p>Я их понимаю. Где бы мы ни были, мне тоже всегда хочется сесть поближе к тебе.</p><p>Люблю тебя ♡</p>';pop.showModal();for(let j=0;j<25;j++){let e=document.createElement('em');e.textContent='♥';e.style.cssText='left:'+Math.random()*95+'%;animation-delay:'+Math.random()+'s;font-size:'+(12+Math.random()*25)+'px';pop.append(e);setTimeout(()=>e.remove(),4100)}}
+pop.onkeydown=e=>{if(index!=null&&['ArrowLeft','ArrowRight'].includes(e.key))openPic(index+(e.key=='ArrowLeft'?-1:1))}
+pop.ontouchstart=e=>start=e.touches[0].clientX
+pop.ontouchend=e=>{let d=start-e.changedTouches[0].clientX;if(index!=null&&Math.abs(d)>55)openPic(index+Math.sign(d))}
+
+const quiet=matchMedia('(prefers-reduced-motion: reduce)').matches
+if(!quiet){
+const bar=document.getElementById('progress')
+addEventListener('scroll',()=>bar.style.transform='scaleX('+scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight)+')',{passive:true})
+document.querySelectorAll('.grid button').forEach(btn=>{
+let frame=btn.firstChild
+btn.onpointermove=e=>{if(e.pointerType!='mouse')return
+let r=btn.getBoundingClientRect()
+frame.style.transform='perspective(650px) rotateY('+((e.clientX-r.left)/r.width-.5)*16+'deg) rotateX('+(.5-(e.clientY-r.top)/r.height)*16+'deg)'}
+btn.onpointerleave=()=>frame.style.transform=''
+})
+let last=0
+document.addEventListener('pointermove',e=>{
+if(e.pointerType!='mouse'||Date.now()-last<140||!e.target.closest('section,article h2'))return
+last=Date.now()
+let el=document.createElementNS('http://www.w3.org/2000/svg','svg')
+el.innerHTML='<use href="#paw"/>'
+el.setAttribute('class','spark')
+el.style.left=e.clientX+6+'px';el.style.top=e.clientY+6+'px'
+document.body.append(el)
+el.animate([{opacity:.7,transform:'rotate(-28deg)'},{opacity:0,transform:'translateY(-38px) rotate(25deg) scale(.4)'}],850).onfinish=()=>el.remove()
+})
+}
+
+const sizes=[210562,130503,78649,129457,238364,169385,135474,169346,222978,172016,157262,103349,131428,178770,197005,252668,168594,179392,183233,232112,163789,181964,161896],total=sizes.reduce((a,b)=>a+b),bytes=sizes.map(()=>0),done=new Set()
+const byId=id=>document.getElementById(id)
+let began,base,tick
+byId('retry').style.display='none'
+function draw(){
+const sum=bytes.reduce((a,b)=>a+b),elapsed=(performance.now()-began)/1000
+const pct=done.size===23?100:Math.min(99,Math.floor(sum*100/total))
+byId('meter').value=pct;byId('percent').textContent=pct+'%'
+let sec=Math.max(1,Math.ceil((total-sum)*elapsed/(sum-base)))
+byId('eta').textContent=pct===100?'Готово!':sum<=base||elapsed<1?'Оцениваем время…':'Осталось ≈ '+(sec>=60?Math.floor(sec/60)+' мин ':'')+sec%60+' с'
+}
+function download(i){return new Promise(resolve=>{
+const x=new XMLHttpRequest()
+x.open('GET',photos[i]);x.responseType='blob';x.timeout=30000
+x.onprogress=e=>{bytes[i]=Math.min(sizes[i],e.loaded);draw()}
+x.onloadend=async()=>{
+try{
+if(x.status!==200||x.response.size!==sizes[i])throw Error()
+const url=URL.createObjectURL(x.response),im=new Image();im.src=url;await im.decode()
+document.querySelectorAll('[data-pic="'+i+'"]').forEach(img=>img.src=url)
+photos[i]=url;done.add(i);bytes[i]=sizes[i]
+}catch{bytes[i]=0}
+draw();resolve()
+};x.send()
+})}
+async function loadAlbum(){
+byId('retry').style.display='none';byId('message').textContent='Загружаем фотографии, пожалуйста, подождите…'
+began=performance.now();base=bytes.reduce((a,b)=>a+b);draw();tick=setInterval(draw,1000)
+const q=sizes.map((_,i)=>i).filter(i=>!done.has(i))
+async function worker(){while(q.length){
+const i=q.shift()
+for(let attempt=0;attempt<3&&!done.has(i);attempt++){
+if(attempt)await new Promise(r=>setTimeout(r,attempt*1000))
+await download(i)
+}
+}}
+await Promise.all([worker(),worker(),worker()]);clearInterval(tick);draw()
+if(done.size===23)setTimeout(()=>{document.body.classList.remove('busy');byId('waiter').remove()},450)
+else{byId('eta').textContent='Загружено '+done.size+' из 23';byId('message').textContent='Не все фотографии загрузились. Попробуем ещё раз?';byId('retry').hidden=false;byId('retry').style.display='inline-block'}
+}
+byId('retry').onclick=loadAlbum;loadAlbum()
+</script></html>
+
+
